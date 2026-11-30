@@ -8,6 +8,6 @@
   <a href="https://x.com/UdaySheth_">X</a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="assets/stats.svg" alt="GitHub activity statistics" width="100%">
-</p>
+</p> -->
